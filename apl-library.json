@@ -1,0 +1,20 @@
+{
+  "name": "contributors_txt",
+  "package": "contributors-txt",
+  "version": "1.0.0",
+  "title": "مكتبة contributors_txt للغة APL",
+  "description": "مكتبة contributors_txt للغة APL. كلمات عربية للغة APL تلف حزمة contributors_txt.",
+  "entry": "contributors_txt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "contributors-txt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "contributors_txt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-contributors_txt"
+}
