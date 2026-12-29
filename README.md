@@ -1,3 +1,5 @@
+Last updated: 2026-12-18
+
 # مكتبة contributors_txt للغة APL
 
 مكتبة contributors_txt للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `contributors_txt`.
